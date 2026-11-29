@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogicLab - Half Adder Simulator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>LogicLab</h1>
+        <p>Interactive Half Adder Simulator</p>
+    </header>
+
+    <main>
+
+        <!-- Input Section -->
+        <section class="controls">
+            <h2>Input Controls</h2>
+
+            <div class="input-container">
+                <div class="input-box">
+                    <label for="inputA">Input A</label>
+                    <select id="inputA">
+                        <option value="0">0</option>
+                        <option value="1">1</option>
+                    </select>
+                </div>
+
+                <div class="input-box">
+                    <label for="inputB">Input B</label>
+                    <select id="inputB">
+                        <option value="0">0</option>
+                        <option value="1">1</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <!-- Output Section -->
+        <section class="outputs">
+            <h2>Output Results</h2>
+
+            <div class="output-container">
+                <div class="result">
+                    <h3>SUM</h3>
+                    <p id="sum">0</p>
+                </div>
+
+                <div class="result">
+                    <h3>CARRY</h3>
+                    <p id="carry">0</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Truth Table Section -->
+        <section class="truth-table">
+            <h2>Half Adder Truth Table</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Input A</th>
+                        <th>Input B</th>
+                        <th>SUM</th>
+                        <th>CARRY</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr data-a="0" data-b="0">
+                        <td>0</td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td>0</td>
+                    </tr>
+
+                    <tr data-a="0" data-b="1">
+                        <td>0</td>
+                        <td>1</td>
+                        <td>1</td>
+                        <td>0</td>
+                    </tr>
+
+                    <tr data-a="1" data-b="0">
+                        <td>1</td>
+                        <td>0</td>
+                        <td>1</td>
+                        <td>0</td>
+                    </tr>
+
+                    <tr data-a="1" data-b="1">
+                        <td>1</td>
+                        <td>1</td>
+                        <td>0</td>
+                        <td>1</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>LogicLab | Half Adder Simulator</p>
+    </footer>
+
+</body>
+</html>
